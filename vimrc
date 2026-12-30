@@ -42,4 +42,3 @@ inoremap <Right> <cmd>call augment#Accept()<cr><esc>:let g:augment_disable_compl
 let g:augment_disable_completions = v:true
 inoremap <Down> <esc>:let g:augment_disable_completions = v:false<cr>a
 inoremap <Left> <esc>:let g:augment_disable_completions = v:true<cr>a
-noremap <leader>x :q<cr>:q<cr>:q<cr>

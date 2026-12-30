@@ -1,6 +1,7 @@
 #! /usr/bin/env python3
 from subprocess import run
 import sys
+import shutil
 
 name = sys.argv[-1]
 args = ["vim", "-O", f"include/{name}.hpp"]
@@ -11,4 +12,5 @@ elif len(sys.argv) == 2:
 else:
     raise Exception(f"`cpp-open` takes 1 or 2 arguments.")
 args.append(f"test/test_{name}.cpp")
-run(args)
+cols, lines = shutil.get_terminal_size()
+run(args[:2 + cols//120])
